@@ -1,0 +1,3 @@
+C:/Repositories/Software-Rasterizer-Cpu/SwRasterizerV1/cmake-build-debug/CMakeFiles/SwRasterizerV1.dir
+C:/Repositories/Software-Rasterizer-Cpu/SwRasterizerV1/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Repositories/Software-Rasterizer-Cpu/SwRasterizerV1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
